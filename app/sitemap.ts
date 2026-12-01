@@ -18,11 +18,9 @@ const neighborhoodPages = [
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {
-  const lastModified = new Date();
-  const priorityPages = toSitemapEntries(GSC_INDEX_PAGES, lastModified);
+  const priorityPages = toSitemapEntries(GSC_INDEX_PAGES);
   const neighborhoodEntries = neighborhoodPages.map((page) => ({
     url: absoluteUrl(page.path),
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));

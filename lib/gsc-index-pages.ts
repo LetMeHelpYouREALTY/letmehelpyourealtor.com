@@ -48,13 +48,9 @@ export function gscIndexPageUrls(): string[] {
   return GSC_INDEX_PAGES.map((page) => absoluteUrl(page.path));
 }
 
-export function toSitemapEntries(
-  pages: GscIndexPage[],
-  lastModified = new Date(),
-): MetadataRoute.Sitemap {
+export function toSitemapEntries(pages: GscIndexPage[]): MetadataRoute.Sitemap {
   return pages.map((page) => ({
     url: absoluteUrl(page.path),
-    lastModified,
     changeFrequency: page.changeFrequency,
     priority: page.priority,
   }));
