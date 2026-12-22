@@ -36,16 +36,9 @@ export default async function Home() {
     description: siteConfig.description,
     address: {
       "@type": "PostalAddress",
-      streetAddress: officeInfo.address.street,
       addressLocality: officeInfo.address.city,
       addressRegion: officeInfo.address.state,
-      postalCode: officeInfo.address.zip,
       addressCountry: "US",
-    },
-    geo: {
-      "@type": "GeoCoordinates",
-      latitude: officeInfo.coordinates.lat,
-      longitude: officeInfo.coordinates.lng,
     },
     areaServed: {
       "@type": "City",

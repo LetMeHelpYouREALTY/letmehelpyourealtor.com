@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Phone, Mail, MapPin } from "lucide-react";
-import { agentInfo, officeInfo, siteConfig } from "@/lib/site-config";
+import { agentInfo, siteConfig } from "@/lib/site-config";
 import { june2026Services } from "@/lib/letmehelpyou-services";
 
 export default function Footer() {
@@ -68,7 +68,11 @@ export default function Footer() {
             <ul className="space-y-3 text-sm">
               <li className="flex items-start gap-3">
                 <MapPin className="h-5 w-5 text-lmhy-gold shrink-0 mt-0.5" />
-                <span className="text-white/70">{officeInfo.address.full}</span>
+                <span className="text-white/70">
+                  Berkshire Hathaway HomeServices Nevada Properties
+                  <br />
+                  License S.0197614.LLC
+                </span>
               </li>
               <li className="flex items-center gap-3">
                 <Phone className="h-5 w-5 text-lmhy-gold shrink-0" />
@@ -91,12 +95,12 @@ export default function Footer() {
             </ul>
             <div className="mt-4 flex flex-wrap gap-3">
               <a
-                href="https://www.google.com/maps/search/?api=1&query=9406+W+Lake+Mead+Blvd+Suite+100+Las+Vegas+NV+89134"
+                href="https://calendly.com/drjanduffy/15min?utm_source=letmehelpyourealtor-com&utm_medium=website&utm_campaign=book-a-call"
                 target="_blank"
-                rel="noopener noreferrer"
+                rel="noopener"
                 className="text-xs font-semibold text-lmhy-gold hover:text-lmhy-sand no-underline"
               >
-                Directions
+                Book a call
               </a>
               <Link
                 href="/google-business"

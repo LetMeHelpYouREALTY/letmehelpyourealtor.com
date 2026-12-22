@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Phone } from "lucide-react";
 import type { DomainConfig } from "@/lib/domain-config";
-import { agentInfo, officeInfo } from "@/lib/site-config";
+import { agentInfo } from "@/lib/site-config";
 
 type LMHYCTAProps = {
   config: DomainConfig;
@@ -43,7 +43,7 @@ export default function LMHYCTA({ config }: LMHYCTAProps) {
             {agentInfo.name}, {agentInfo.title} · License {agentInfo.license}
           </p>
           <p className="text-xs text-white/60 mt-2">
-            {officeInfo.address.full} · {agentInfo.brokerage}
+            {agentInfo.brokerage}
           </p>
         </div>
       </div>
