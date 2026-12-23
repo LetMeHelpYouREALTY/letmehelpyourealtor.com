@@ -60,7 +60,7 @@ interface ReviewsSectionProps {
   title?: string;
   /** Custom subtitle */
   subtitle?: string;
-  /** Google Business Profile URL */
+  /** Reviews page URL */
   googleReviewsUrl?: string;
   /** Custom class name */
   className?: string;
@@ -71,8 +71,8 @@ export default function ReviewsSection({
   // Pass `reviews` explicitly to show verified quotes.
   reviews = [],
   title = "What Clients Say",
-  subtitle = "Read verified client reviews on Realtor.com and Google",
-  googleReviewsUrl = "/google-business",
+  subtitle = "Read verified client reviews on Realtor.com",
+  googleReviewsUrl = agentStats.reviewSourceUrl,
   className = "",
 }: ReviewsSectionProps) {
   return (
@@ -167,7 +167,7 @@ export default function ReviewsSection({
         </div>
         )}
 
-        {/* Google Reviews CTA */}
+        {/* Reviews CTA */}
         <div className="text-center mt-12">
           <a
             href={googleReviewsUrl}
@@ -175,7 +175,7 @@ export default function ReviewsSection({
             rel="noopener noreferrer"
             className="inline-flex items-center gap-2 text-lmhy-coral hover:text-lmhy-coral-dark font-semibold no-underline"
           >
-            View Google Reviews
+            Read reviews
             <Star className="h-5 w-5 fill-lmhy-gold text-lmhy-gold" />
           </a>
         </div>

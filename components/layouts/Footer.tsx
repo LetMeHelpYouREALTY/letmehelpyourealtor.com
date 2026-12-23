@@ -102,12 +102,14 @@ export default function Footer() {
               >
                 Book a call
               </a>
-              <Link
-                href="/google-business"
+              <a
+                href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1"
+                target="_blank"
+                rel="noopener noreferrer"
                 className="text-xs font-semibold text-lmhy-gold hover:text-lmhy-sand no-underline"
               >
-                Google Reviews
-              </Link>
+                Read reviews
+              </a>
             </div>
           </div>
         </div>

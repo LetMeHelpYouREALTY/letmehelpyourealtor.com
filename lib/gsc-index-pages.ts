@@ -21,7 +21,6 @@ export const GSC_INDEX_PAGES: GscIndexPage[] = [
   { path: "/market-report", priority: 0.9, changeFrequency: "weekly" },
   { path: "/market-update", priority: 0.9, changeFrequency: "weekly" },
   { path: "/market-insights", priority: 0.9, changeFrequency: "monthly" },
-  { path: "/google-business", priority: 0.9, changeFrequency: "monthly" },
   { path: "/faq", priority: 0.8, changeFrequency: "monthly" },
   { path: "/buyers", priority: 0.8, changeFrequency: "monthly" },
   { path: "/sellers", priority: 0.8, changeFrequency: "monthly" },

@@ -10,7 +10,7 @@ import { withPageCanonical } from "@/lib/page-metadata";
 const pageMetadata: Metadata = {
   title: "Contact Dr. Jan Duffy | Berkshire Hathaway HomeServices Las Vegas",
   description:
-    "Contact Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties. Schedule an appointment, get directions, or call (702) 500-1942. Las Vegas, Henderson, Summerlin real estate expert.",
+    "Contact Dr. Jan Duffy at Berkshire Hathaway HomeServices Nevada Properties. Book a time or call (702) 500-1942. Las Vegas, Henderson, Summerlin real estate expert.",
   keywords: [
     "contact real estate agent Las Vegas",
     "Berkshire Hathaway contact",
@@ -167,8 +167,8 @@ export default function ContactPage() {
                   <Calendar className="h-10 w-10 mx-auto mb-3" />
                   <h2 className="text-2xl font-bold mb-2">Schedule an Appointment</h2>
                   <p className="text-white/85">
-                    Book a time that works for you—phone consultation, property showing, 
-                    or in-person meeting at our office.
+                    Book a time that works for you—phone consultation, property showing,
+                    or an in-person meeting.
                   </p>
                 </div>
                 <CalendlyWidget height="600px" />
