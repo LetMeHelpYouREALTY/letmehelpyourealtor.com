@@ -43,6 +43,8 @@ export interface LeadCaptureRequest {
   
   // Security
   turnstileToken?: string;
+  hp?: string; // honeypot: must stay empty
+  formElapsedMs?: number; // time from form shown to submit
   
   // Custom fields
   customFields?: Record<string, any>;
@@ -76,9 +78,38 @@ async function verifyTurnstileToken(token: string): Promise<boolean> {
   }
 }
 
+// Forms that send the spam-guard signals. A submission claiming one of these
+// sources without the signals came from a script, not the page.
+const SPAM_GUARDED_SOURCES = new Set(['services-page']);
+const MIN_FILL_MS = 3000;
+
+function looksAutomated(data: LeadCaptureRequest): boolean {
+  if (typeof data.hp === 'string' && data.hp.trim() !== '') return true;
+  const guarded = SPAM_GUARDED_SOURCES.has(data.source ?? '');
+  if (!guarded && data.formElapsedMs === undefined) return false;
+  const elapsed = Number(data.formElapsedMs);
+  return !Number.isFinite(elapsed) || elapsed < MIN_FILL_MS;
+}
+
 export async function POST(request: NextRequest) {
   try {
     const data: LeadCaptureRequest = await request.json();
+
+    // Spam guard: answer exactly like a real submission, but send nothing on
+    // to Follow Up Boss, so bots can't tell which check stopped them.
+    if (looksAutomated(data)) {
+      console.warn('[Lead Capture] spam guard blocked a submission', {
+        source: data.source,
+        honeypot: Boolean(data.hp),
+        elapsedMs: data.formElapsedMs ?? null,
+      });
+      return NextResponse.json({
+        success: true,
+        personId: null,
+        isNew: true,
+        message: 'Lead created successfully',
+      });
+    }
 
     // Check rate limit (5 submissions per hour per IP)
     const clientId = getClientId(request);

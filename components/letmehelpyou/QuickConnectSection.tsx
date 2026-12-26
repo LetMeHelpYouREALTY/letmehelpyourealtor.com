@@ -57,6 +57,7 @@ type QuickConnectSectionProps = {
   formType?: LeadCaptureFormProps["formType"];
   defaultTags?: string[];
   stage?: string;
+  spamGuard?: boolean;
 };
 
 const defaultBullets: Bullet[] = [
@@ -86,6 +87,7 @@ export default function QuickConnectSection({
   formType = "property-search",
   defaultTags = ["website", "homepage", "buyer-intent"],
   stage = "New Lead",
+  spamGuard = false,
 }: QuickConnectSectionProps) {
   return (
     <section className="lmhy-section bg-white" id={id}>
@@ -121,6 +123,7 @@ export default function QuickConnectSection({
               formType={formType}
               defaultTags={defaultTags}
               stage={stage}
+              spamGuard={spamGuard}
             />
           </div>
         </div>

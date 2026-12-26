@@ -11,7 +11,7 @@
 
 'use client';
 
-import { useState } from 'react';
+import { useRef, useState } from 'react';
 import { Turnstile } from '@marsidev/react-turnstile';
 import { Button } from '@/components/ui/button';
 import { Input } from '@/components/ui/input';
@@ -23,6 +23,8 @@ export interface LeadCaptureFormProps {
   formType?: 'contact' | 'property-search' | 'home-valuation' | 'newsletter';
   onSuccess?: () => void;
   onError?: (error: string) => void;
+  /** Adds an invisible honeypot field and a fill-time signal, checked on the server. */
+  spamGuard?: boolean;
 }
 
 export function LeadCaptureForm({
@@ -32,11 +34,15 @@ export function LeadCaptureForm({
   formType = 'contact',
   onSuccess,
   onError,
+  spamGuard = false,
 }: LeadCaptureFormProps) {
   const [loading, setLoading] = useState(false);
   const [success, setSuccess] = useState(false);
   const [error, setError] = useState<string | null>(null);
   const [turnstileToken, setTurnstileToken] = useState<string>('');
+  // Spam guard: when the form appeared, and a field people never see or fill
+  const [renderedAt] = useState(() => Date.now());
+  const honeypotRef = useRef<HTMLInputElement>(null);
 
   const [formData, setFormData] = useState({
     firstName: '',
@@ -84,6 +90,12 @@ export function LeadCaptureForm({
           stage,
           tags: defaultTags,
           turnstileToken, // CAPTCHA verification
+          ...(spamGuard
+            ? {
+                hp: honeypotRef.current?.value ?? '',
+                formElapsedMs: Date.now() - renderedAt,
+              }
+            : {}),
         }),
       });
 
@@ -337,6 +349,22 @@ export function LeadCaptureForm({
           placeholder="How can Dr. Jan Duffy help you?"
         />
       </div>
+
+      {/* Honeypot: hidden from people, keyboards and screen readers; bots fill it */}
+      {spamGuard && (
+        <div hidden aria-hidden="true">
+          <label htmlFor="lmhy_hp">Leave this field empty</label>
+          <input
+            ref={honeypotRef}
+            id="lmhy_hp"
+            name="lmhy_hp"
+            type="text"
+            tabIndex={-1}
+            autoComplete="off"
+            defaultValue=""
+          />
+        </div>
+      )}
 
       {/* Cloudflare Turnstile CAPTCHA */}
       {process.env.NEXT_PUBLIC_TURNSTILE_SITE_KEY && (

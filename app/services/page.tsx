@@ -133,6 +133,7 @@ export default async function ServicesPage() {
           source="services-page"
           formType="contact"
           defaultTags={["website", "services", "consultation"]}
+          spamGuard
         />
         <LMHYCTA config={config} />
       </main>

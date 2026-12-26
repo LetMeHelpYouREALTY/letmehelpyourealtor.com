@@ -250,4 +250,24 @@ describe('LeadCaptureForm', () => {
     expect(screen.getByLabelText(/first name/i)).toHaveValue('')
     expect(screen.getByLabelText(/email/i)).toHaveValue('')
   })
+
+  it('sends the spam-guard signals only when spamGuard is on', async () => {
+    const user = userEvent.setup()
+    ;(global.fetch as any).mockResolvedValue({ ok: true, json: async () => ({ success: true }) })
+
+    const { container } = render(<LeadCaptureForm spamGuard source="services-page" />)
+    const honeypot = container.querySelector('input[name="lmhy_hp"]')
+    expect(honeypot).not.toBeNull()
+    expect(honeypot?.closest('[hidden]')).not.toBeNull()
+
+    await user.type(screen.getByLabelText(/first name/i), 'Real')
+    await user.type(screen.getByLabelText(/last name/i), 'Person')
+    await user.type(screen.getByLabelText(/email/i), 'real@example.com')
+    await user.click(screen.getByRole('button', { name: /submit/i }))
+
+    await waitFor(() => expect(global.fetch).toHaveBeenCalled())
+    const body = JSON.parse((global.fetch as any).mock.calls[0][1].body)
+    expect(body.hp).toBe('')
+    expect(typeof body.formElapsedMs).toBe('number')
+  })
 })
