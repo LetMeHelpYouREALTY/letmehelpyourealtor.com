@@ -67,6 +67,9 @@ export default function LMHYHero({ config }: LMHYHeroProps) {
             <span>
               <strong className="text-white">30+</strong> years in the Valley
             </span>
+            <span>
+              <strong className="text-white">4.9★</strong> on Realtor.com (51 reviews, December 2026)
+            </span>
           </div>
         </div>
       </div>

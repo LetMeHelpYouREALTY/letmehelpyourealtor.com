@@ -17,6 +17,14 @@ export interface Review {
 // No default reviews: pass real client reviews explicitly. The section renders nothing without them.
 export const defaultReviews: Review[] = [];
 
+/** Mirrors `agentStats` (Realtor.com profile) — single source for the stars and count shown in the UI */
+export const aggregateRating = {
+  ratingValue: agentStats.averageRating,
+  reviewCount: agentStats.reviewCount,
+  bestRating: 5,
+  worstRating: 1,
+};
+
 interface ReviewsSectionProps {
   /** Custom reviews to display */
   reviews?: Review[];
@@ -39,8 +47,6 @@ export default function ReviewsSection({
   googleReviewsUrl = agentStats.reviewSourceUrl,
   className = "",
 }: ReviewsSectionProps) {
-  if (!reviews || reviews.length === 0) return null;
-
   return (
     <section className={`lmhy-section bg-white ${className}`}>
       <div className="lmhy-container">
@@ -50,6 +56,31 @@ export default function ReviewsSection({
             {title}
           </h2>
           <p className="text-lg text-lmhy-charcoal/70 max-w-3xl mx-auto">{subtitle}</p>
+          <div className="flex items-center justify-center gap-2 mt-4">
+            <div className="flex">
+              {[...Array(5)].map((_, i) => (
+                <Star
+                  key={i}
+                  className={`h-6 w-6 ${
+                    i < Math.floor(aggregateRating.ratingValue)
+                      ? "text-lmhy-gold fill-lmhy-gold"
+                      : "text-lmhy-sand"
+                  }`}
+                />
+              ))}
+            </div>
+            <span className="text-lg font-semibold text-lmhy-charcoal">
+              {aggregateRating.ratingValue.toFixed(1)}
+            </span>
+            <a
+              href={agentStats.reviewSourceUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-lmhy-charcoal/60 underline-offset-2 hover:underline"
+            >
+              ({aggregateRating.reviewCount} reviews on {agentStats.reviewSourceName}, December 2026)
+            </a>
+          </div>
         </div>
 
         {reviews.length > 0 && (

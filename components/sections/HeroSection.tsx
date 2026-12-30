@@ -81,6 +81,9 @@ export default function HeroSection() {
           <span>
             <strong className="text-white">500+</strong> families helped
           </span>
+          <span>
+            <strong className="text-white">4.9★</strong> on Realtor.com (51 reviews, December 2026)
+          </span>
           <span>Las Vegas · Henderson · Summerlin</span>
         </div>
       </div>
