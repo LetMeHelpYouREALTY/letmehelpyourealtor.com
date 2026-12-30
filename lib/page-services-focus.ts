@@ -45,7 +45,7 @@ export const gscPageServicesFocus: Record<GscServicePageKey, PageServicesFocusCo
       "Mountains Edge delivers master-planned parks and southwest value below Summerlin pricing. In June 2026’s balanced market, buyers here win with concession strategy—not just list price.",
     serviceIds: ["buyer-advocacy", "new-construction", "hyperlocal"],
     localInsight:
-      "Exploration Peak Park and I-215 access attract families and California relocators seeking southwest Las Vegas value. Concessions appear on roughly one-third of Valley closings.",
+      "Exploration Peak Park and I-215 access attract buyers and California relocators seeking southwest Las Vegas value. Concessions appear on roughly one-third of Valley closings.",
     quickConnect: {
       id: "mountains-edge-consult",
       badge: "Mountains Edge",
@@ -96,7 +96,7 @@ export const gscPageServicesFocus: Record<GscServicePageKey, PageServicesFocusCo
     badge: "Northwest Las Vegas",
     headline: "Centennial Hills relocation & buyer services",
     intro:
-      "Centennial Hills pairs mountain proximity with northwest growth corridors. Families and relocators choose it for parks, newer schools, and relative value versus Summerlin.",
+      "Centennial Hills pairs mountain proximity with northwest growth corridors. Buyers and relocators choose it for parks, trails, and relative value versus Summerlin.",
     serviceIds: ["buyer-advocacy", "pre-underwriting", "hyperlocal"],
     localInsight:
       "Northwest Las Vegas continues to absorb relocators priced out of California coastal markets while staying within Clark County’s balanced ~4.6-month supply.",
@@ -126,7 +126,7 @@ export const gscPageServicesFocus: Record<GscServicePageKey, PageServicesFocusCo
       "Southern Highlands blends championship golf, guard-gated streets, and custom lots minutes from the Strip. Sellers need trophy marketing; buyers need concession strategy even in luxury tiers.",
     serviceIds: ["luxury", "seller-strategy", "hyperlocal"],
     localInsight:
-      "Tree-lined streets and Southern Highlands Golf Club anchor one of Las Vegas’s most established luxury master plans—attracting move-up buyers and custom-home investors.",
+      "Tree-lined streets and Southern Highlands Golf Club anchor one of Las Vegas’s most mature luxury master plans—attracting move-up buyers and custom-home investors.",
     quickConnect: {
       id: "southern-highlands-consult",
       badge: "Southern Highlands",
@@ -147,7 +147,7 @@ export const gscPageServicesFocus: Record<GscServicePageKey, PageServicesFocusCo
   },
   henderson: {
     path: "/neighborhoods/henderson",
-    badge: "Henderson NV · Family market",
+    badge: "Henderson NV · Master-planned market",
     headline: "Henderson buyer, rental & relocation services",
     intro:
       "Henderson remains a top-performing submarket for families and investors—nearby public schools, Green Valley maturity, and rental demand above the metro average in 2026.",
@@ -163,7 +163,7 @@ export const gscPageServicesFocus: Record<GscServicePageKey, PageServicesFocusCo
       bullets: [
         { icon: "plane", text: "California relocation briefings with tax and commute comparisons" },
         { icon: "dollar", text: "Rental yield modeling for Henderson single-family investments" },
-        { icon: "shield", text: "Family-focused buyer advocacy with HOA and school diligence" },
+        { icon: "shield", text: "Buyer advocacy with HOA and school-zoning diligence" },
       ],
       formHeading: "Henderson buyer or investor consult",
       formSubtext: "Median near $485K · avg DOM lower than metro in strong submarkets.",

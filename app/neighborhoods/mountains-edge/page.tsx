@@ -130,8 +130,7 @@ export default function MountainsEdgePage() {
                 <strong>Mountains Edge</strong> delivers what many Las Vegas buyers are seeking:
                 master-planned community amenities at prices significantly below Summerlin or
                 Henderson. This 3,500-acre community in southwest Las Vegas offers mountain views,
-                exceptional parks, and modern homes—without the premium prices of the valley's
-                more established luxury markets. <strong>Berkshire Hathaway HomeServices</strong>
+                exceptional parks, and modern homes—without the premium prices of the valley's older luxury markets. <strong>Berkshire Hathaway HomeServices</strong>
                 helps value-conscious buyers discover Mountains Edge's potential.
               </p>
               <p>
@@ -146,8 +145,7 @@ export default function MountainsEdgePage() {
                 <strong>Berkshire Hathaway HomeServices Nevada Properties</strong> serves Mountains
                 Edge buyers with the same commitment to excellence we bring to the valley's luxury
                 markets. Dr. Jan Duffy understands that value doesn't mean compromise—it means
-                finding the right home at the right price. For families priced out of Summerlin
-                or Henderson, Mountains Edge delivers comparable lifestyle at accessible prices.
+                finding the right home at the right price. For buyers priced out of Summerlin or Henderson, Mountains Edge delivers comparable amenities at accessible prices.
               </p>
 
               {/* Community Highlights */}
@@ -303,20 +301,6 @@ export default function MountainsEdgePage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-lmhy-coral/5 border-l-4 border-lmhy-coral rounded-lg p-8">
-              <blockquote className="text-lg text-lmhy-charcoal/80 italic mb-4">
-                "Mountains Edge is where I send buyers who want master-planned living without the
-                Summerlin price tag. The park is incredible, the homes are modern, and the value
-                is undeniable. As a Berkshire Hathaway HomeServices agent, I help clients see
-                that finding the right home isn't about spending the most—it's about spending wisely."
-              </blockquote>
-              <cite className="text-lmhy-charcoal font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">

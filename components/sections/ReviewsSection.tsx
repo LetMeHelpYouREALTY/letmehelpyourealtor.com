@@ -14,44 +14,8 @@ export interface Review {
   date?: string;
 }
 
-// Default reviews
-export const defaultReviews: Review[] = [
-  {
-    id: 1,
-    name: "Tom Sanders",
-    location: "Las Vegas, NV",
-    rating: 5,
-    text: "Dr. Duffy made our home buying experience seamless. Her knowledge of the Las Vegas market is unmatched, and she guided us through every step with professionalism and care.",
-    image: "/Image/person1.jpeg",
-    date: "2025-11-15",
-  },
-  {
-    id: 2,
-    name: "Vitor Palmer",
-    location: "Henderson, NV",
-    rating: 5,
-    text: "We couldn't be happier with our new home! The entire process was smooth, and Dr. Duffy's attention to detail and negotiation skills saved us thousands. Highly recommend!",
-    image: "/Image/person_2-min.jpg",
-    date: "2025-10-22",
-  },
-  {
-    id: 3,
-    name: "Emily Rodriguez",
-    location: "Summerlin, NV",
-    rating: 5,
-    text: "As first-time homebuyers, we were nervous about the process. Dr. Duffy patiently explained everything and helped us find the perfect home in our budget. Thank you!",
-    image: "/Image/person_4-min.jpg",
-    date: "2025-09-08",
-  },
-];
-
-/** Mirrors `agentStats` (Realtor.com profile) — single source for the stars and count shown in the UI */
-export const aggregateRating = {
-  ratingValue: agentStats.averageRating,
-  reviewCount: agentStats.reviewCount,
-  bestRating: 5,
-  worstRating: 1,
-};
+// No default reviews: pass real client reviews explicitly. The section renders nothing without them.
+export const defaultReviews: Review[] = [];
 
 interface ReviewsSectionProps {
   /** Custom reviews to display */
@@ -75,6 +39,8 @@ export default function ReviewsSection({
   googleReviewsUrl = agentStats.reviewSourceUrl,
   className = "",
 }: ReviewsSectionProps) {
+  if (!reviews || reviews.length === 0) return null;
+
   return (
     <section className={`lmhy-section bg-white ${className}`}>
       <div className="lmhy-container">
@@ -84,31 +50,6 @@ export default function ReviewsSection({
             {title}
           </h2>
           <p className="text-lg text-lmhy-charcoal/70 max-w-3xl mx-auto">{subtitle}</p>
-          <div className="flex items-center justify-center gap-2 mt-4">
-            <div className="flex">
-              {[...Array(5)].map((_, i) => (
-                <Star
-                  key={i}
-                  className={`h-6 w-6 ${
-                    i < Math.floor(aggregateRating.ratingValue)
-                      ? "text-lmhy-gold fill-lmhy-gold"
-                      : "text-lmhy-sand"
-                  }`}
-                />
-              ))}
-            </div>
-            <span className="text-lg font-semibold text-lmhy-charcoal">
-              {aggregateRating.ratingValue.toFixed(1)}
-            </span>
-            <a
-              href={agentStats.reviewSourceUrl}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-lmhy-charcoal/60 underline-offset-2 hover:underline"
-            >
-              ({aggregateRating.reviewCount} reviews on {agentStats.reviewSourceName})
-            </a>
-          </div>
         </div>
 
         {reviews.length > 0 && (
@@ -186,7 +127,7 @@ export default function ReviewsSection({
 
 /**
  * Helper to convert reviews to schema format for ReviewSchema component
- * Use with: <ReviewSchema reviews={getReviewSchemaData(reviews)} aggregateRating={aggregateRating} />
+ * Use with: <ReviewSchema reviews={getReviewSchemaData(reviews)} />
  */
 export function getReviewSchemaData(reviews: Review[]) {
   return reviews.map((review) => ({

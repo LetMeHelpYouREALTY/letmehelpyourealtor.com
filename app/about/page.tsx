@@ -246,10 +246,6 @@ export default function AboutPage() {
                     <div className="text-3xl font-bold text-lmhy-coral mb-1">500+</div>
                     <div className="text-sm text-lmhy-charcoal/70">Transactions</div>
                   </div>
-                  <div className="bg-lmhy-coral/5 rounded-lg p-6 text-center">
-                    <div className="text-3xl font-bold text-lmhy-coral mb-1">5.0★</div>
-                    <div className="text-sm text-lmhy-charcoal/70">Realtor.com Rating</div>
-                  </div>
                 </div>
 
                 {/* Quick Services */}
@@ -388,11 +384,11 @@ export default function AboutPage() {
               What Clients Say About Dr. Jan Duffy
             </h2>
             <p className="text-lmhy-charcoal/70 text-center max-w-3xl mx-auto mb-8">
-              5.0 stars across 50 reviews on{" "}
+              Read client reviews on{" "}
               <a href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1" target="_blank" rel="noopener noreferrer" className="underline">
                 Realtor.com
               </a>
-              , and 500+ transactions closed in Las Vegas.
+              . Dr. Jan has closed 500+ transactions in Las Vegas.
             </p>
           </section>
 

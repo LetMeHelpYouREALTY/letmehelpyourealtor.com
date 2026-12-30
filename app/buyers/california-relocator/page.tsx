@@ -44,7 +44,7 @@ const faqSchema = {
       name: "How much can I save moving from California to Nevada?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a family earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
+        text: "Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on income bracket. Combined with 40-60% lower home prices, a household earning $200K buying a $600K home could save $150K+ over 5 years compared to staying in California.",
       },
     },
     {
@@ -169,7 +169,7 @@ export default function CaliforniaRelocatorPage() {
             </div>
             <div className="text-center">
               <p className="text-green-100 text-lg">
-                A California family earning $250,000/year saves <strong>$25,000+ annually</strong> in state income tax alone by moving to Nevada.
+                A California household earning $250,000/year saves <strong>$25,000+ annually</strong> in state income tax alone by moving to Nevada.
               </p>
             </div>
           </section>
@@ -240,7 +240,7 @@ export default function CaliforniaRelocatorPage() {
                     Downtown Summerlin shopping, and Red Rock Canyon views.
                   </p>
                   <div className="text-sm text-lmhy-charcoal/60 mb-4">
-                    <strong>Best for:</strong> Families from Orange County, coastal CA
+                    <strong>Best for:</strong> Buyers from Orange County, coastal CA
                   </div>
                   <ul className="text-sm space-y-1 text-lmhy-charcoal/80">
                     <li className="flex items-center">
@@ -394,7 +394,7 @@ export default function CaliforniaRelocatorPage() {
                 </h3>
                 <p className="text-lmhy-charcoal/70">
                   Nevada has zero state income tax, saving Californians 9.3%-13.3% depending on
-                  income bracket. Combined with 40-60% lower home prices, a family earning $200K
+                  income bracket. Combined with 40-60% lower home prices, a household earning $200K
                   buying a $600K home could save $150K+ over 5 years compared to staying in California.
                 </p>
               </div>
@@ -434,31 +434,12 @@ export default function CaliforniaRelocatorPage() {
                   What about schools compared to California?
                 </h3>
                 <p className="text-lmhy-charcoal/70">
-                  Nevada public schools overall rank lower than California's, but individual schools
-                  in Summerlin and Henderson rate highly. Many California families choose areas with
-                  nearby public schools or consider private options. Dr. Jan provides school-specific
-                  guidance for every neighborhood.
+                  School assignments depend on the address, so check zoning with CCSD and compare public, charter, and private options. Dr. Jan can tell you which schools serve each neighborhood.
                 </p>
               </div>
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-lmhy-coral/5 border-l-4 border-lmhy-coral rounded-r-xl p-8">
-              <blockquote className="text-lg text-lmhy-charcoal/80 italic mb-4">
-                "I've helped hundreds of California families make the move to Las Vegas. The most
-                common reaction? 'Why didn't we do this sooner?' Between the tax savings, the space,
-                and the lifestyle, most clients can't believe what their California equity buys here.
-                As a <strong>Berkshire Hathaway HomeServices</strong> agent, I coordinate with our
-                California offices to make the transition seamless—you don't have to figure this
-                out alone."
-              </blockquote>
-              <cite className="text-lmhy-charcoal font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-lmhy-coral text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

@@ -177,10 +177,7 @@ export default function SummerlinPage() {
                     <h4 className="font-bold text-lmhy-charcoal text-lg">Nearby Public Schools</h4>
                   </div>
                   <p className="text-lmhy-charcoal/70">
-                    Summerlin is home to some of Nevada's highest-performing schools. The community includes
-                    multiple Nearby public schools, advanced STEM programs, and excellent private school options
-                    like The Meadows School and Bishop Gorman High School. Families consistently choose
-                    Summerlin for its exceptional educational opportunities.
+                    Public schools serving Summerlin include Palo Verde High School and Sig Rogich Middle School, and private options include The Meadows School and Bishop Gorman High School. Check zoning with CCSD.
                   </p>
                 </div>
               </div>
@@ -189,14 +186,13 @@ export default function SummerlinPage() {
               <h3 className="text-2xl font-bold text-lmhy-charcoal mt-12 mb-6">Summerlin School Districts</h3>
               <div className="not-prose bg-white border border-lmhy-sand/60 rounded-xl p-6">
                 <p className="text-lmhy-charcoal/80 mb-4">
-                  Summerlin is served by the Clark County School District with some of Nevada's
-                  highest-rated public schools, plus excellent private options:
+                  Summerlin is served by the Clark County School District, plus private options. Check zoning with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-lmhy-charcoal mb-2">Elementary Schools</h5>
                     <ul className="text-lmhy-charcoal/70 text-sm space-y-1">
-                      <li>• Sig Rogich Middle School (9/10)</li>
+                      <li>• Sig Rogich Middle School</li>
                       <li>• William R. Lummis Elementary</li>
                       <li>• Marion Earl Elementary</li>
                       <li>• Helen Smith Elementary</li>
@@ -206,7 +202,7 @@ export default function SummerlinPage() {
                   <div>
                     <h5 className="font-bold text-lmhy-charcoal mb-2">Middle & High Schools</h5>
                     <ul className="text-lmhy-charcoal/70 text-sm space-y-1">
-                      <li>• Palo Verde High School (8/10)</li>
+                      <li>• Palo Verde High School</li>
                       <li>• West Career & Technical Academy</li>
                       <li>• Del E. Webb Middle School</li>
                       <li>• Sig Rogich Middle School</li>

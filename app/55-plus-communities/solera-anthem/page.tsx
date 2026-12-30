@@ -31,7 +31,7 @@ export const metadata: Metadata = {
   openGraph: {
     title: "Solera at Anthem - Intimate Guard-Gated 55+ in Henderson",
     description:
-      "Close-knit community with guard-gated security. Lower HOA fees, Henderson safety. From $380K. Dr. Jan Duffy, BHHS.",
+      "Close-knit community with guard-gated security. Lower HOA fees, Henderson location. From $380K. Dr. Jan Duffy, BHHS.",
     type: "website",
   },
 };
@@ -258,12 +258,10 @@ export default function SoleraAnthemPage() {
                   <Shield className="h-6 w-6 text-teal-600 mr-3 flex-shrink-0" />
                   <div>
                     <h3 className="font-bold text-lmhy-charcoal mb-2">
-                      Top Safety Rankings
+                      Crime Data You Can Check
                     </h3>
                     <p className="text-lmhy-charcoal/70 text-sm">
-                      Henderson Police publish a 90-day crime map online within the
-                      cities in America. Double security: Henderson's safety plus
-                      Solera's guard gate.
+                      Crime data is public. See the police department's crime map. Solera also has a staffed guard gate.
                     </p>
                   </div>
                 </div>
@@ -348,7 +346,7 @@ export default function SoleraAnthemPage() {
                     Guard-gated entry in Henderson
                   </strong>
                   <p className="text-lmhy-charcoal/70 text-sm">
-                    Double layer of security: Henderson's safety record plus 24/7
+                    Security features: 24/7
                     guard gate
                   </p>
                 </div>

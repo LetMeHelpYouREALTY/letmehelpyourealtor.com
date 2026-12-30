@@ -10,7 +10,7 @@ import PageServicesFocus from "@/components/letmehelpyou/PageServicesFocus";
 export const metadata: Metadata = buildPageMetadata({
   title: "Henderson Real Estate Services | Buyer & Investment Expert",
   description:
-    "June 2026 Henderson services: family buyer advocacy, rental investment consulting, and California relocation briefings. Dr. Jan Duffy, BHHS Nevada. Median near $485K.",
+    "June 2026 Henderson services: buyer advocacy, rental investment consulting, and California relocation briefings. Dr. Jan Duffy, BHHS Nevada. Median near $485K.",
   keywords: [
     "Henderson real estate services",
     "Henderson homes for sale",
@@ -47,10 +47,10 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How safe is Henderson compared to Las Vegas?",
+      name: "Where can I check crime data for Henderson?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Henderson Police publish a 90-day crime map online, and the city appears in national 'Best Places to Live' lists. Dr. Jan can point you to the data for any neighborhood.",
+        text: "Crime data is public. See the police department's crime map.",
       },
     },
     {
@@ -150,15 +150,11 @@ export default function HendersonPage() {
                 and Dr. Jan Duffy brings unmatched expertise to every transaction.
               </p>
               <p>
-                What sets Henderson apart? Start with safety. Henderson consistently ranks as one of America's
-                largest cities, with crime data published online by Henderson Police. The city's
-                schools, parks, and community events create an environment where
-                families thrive. Add in the fact that Nevada has no state income tax, and you understand why
+                What sets Henderson apart? The city runs more than 60 parks and several recreation centers, hosts community events year-round, and Nevada has no state income tax—which is why
                 so many Californians are making Henderson their new home.
               </p>
               <p>
-                The Henderson real estate market offers remarkable diversity. From the established tree-lined
-                streets of <strong>Green Valley</strong> to the resort-style amenities of <strong>Inspirada</strong>,
+                The Henderson real estate market offers remarkable diversity. From the mature, tree-lined streets of <strong>Green Valley</strong> to the resort-style amenities of <strong>Inspirada</strong>,
                 from the luxury estates of <strong>MacDonald Highlands</strong> to the waterfront properties at
                 <strong> Lake Las Vegas</strong>—Henderson has a community for every lifestyle and budget.
                 <strong> Berkshire Hathaway HomeServices Nevada Properties</strong> agents know each of these
@@ -174,19 +170,16 @@ export default function HendersonPage() {
                     <h4 className="font-bold text-lmhy-charcoal text-lg">A city that publishes its crime data online</h4>
                   </div>
                   <p className="text-lmhy-charcoal/70">
-                    Henderson Police publish crime data, and the city regularly appears among America's
-                    largest cities. The Henderson Police Department's community policing approach and
-                    active neighborhood watch programs give
-                    families peace of mind.
+                    Crime data is public. See the police department's crime map.
                   </p>
                 </div>
                 <div className="bg-lmhy-sand/20 p-6 rounded-xl">
                   <div className="flex items-center mb-4">
                     <Users className="h-8 w-8 text-lmhy-coral mr-3" />
-                    <h4 className="font-bold text-lmhy-charcoal text-lg">Family-First Community</h4>
+                    <h4 className="font-bold text-lmhy-charcoal text-lg">Parks and Recreation</h4>
                   </div>
                   <p className="text-lmhy-charcoal/70">
-                    Henderson is designed for families. The city operates over 60 parks, multiple recreation
+                    The city operates over 60 parks, multiple recreation
                     centers, and hundreds of youth programs. The Henderson Libraries system is award-winning,
                     and community events throughout the year—from the Henderson Farmers Market to the annual
                     Heritage Parade—bring neighbors together.
@@ -198,14 +191,13 @@ export default function HendersonPage() {
               <h3 className="text-2xl font-bold text-lmhy-charcoal mt-12 mb-6">Henderson School Districts</h3>
               <div className="not-prose bg-white border border-lmhy-sand/60 rounded-xl p-6">
                 <p className="text-lmhy-charcoal/80 mb-4">
-                  Henderson offers some of Nevada's nearby public schools through Clark County School District,
-                  plus excellent charter and private options:
+                  Henderson is served by Clark County School District, plus charter and private options. Check zoning with CCSD:
                 </p>
                 <div className="grid md:grid-cols-3 gap-4">
                   <div>
                     <h5 className="font-bold text-lmhy-charcoal mb-2">Elementary Schools</h5>
                     <ul className="text-lmhy-charcoal/70 text-sm space-y-1">
-                      <li>• John C. Vanderburg (9/10)</li>
+                      <li>• John C. Vanderburg</li>
                       <li>• Elise L. Wolff Elementary</li>
                       <li>• C.T. Sewell Elementary</li>
                       <li>• Pinecrest Academy (Charter)</li>
@@ -215,7 +207,7 @@ export default function HendersonPage() {
                   <div>
                     <h5 className="font-bold text-lmhy-charcoal mb-2">Middle & High Schools</h5>
                     <ul className="text-lmhy-charcoal/70 text-sm space-y-1">
-                      <li>• Coronado High School (8/10)</li>
+                      <li>• Coronado High School</li>
                       <li>• Green Valley High School</li>
                       <li>• Foothill High School</li>
                       <li>• Bob Miller Middle School</li>
@@ -311,7 +303,7 @@ export default function HendersonPage() {
               <p>
                 Choosing <strong>Berkshire Hathaway HomeServices</strong> for your Henderson home search means
                 working with agents who understand the subtle differences between Henderson's many communities.
-                Dr. Jan Duffy can explain which neighborhoods have the nearby public schools for your children's ages,
+                Dr. Jan Duffy can explain which public schools serve each neighborhood (check zoning with CCSD),
                 which HOAs are well-managed, and which areas offer the strongest investment potential. That
                 local knowledge, backed by the resources and reputation of Berkshire Hathaway, makes all the
                 difference.
@@ -319,20 +311,6 @@ export default function HendersonPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-lmhy-coral/5 border-l-4 border-lmhy-coral rounded-lg p-8">
-              <blockquote className="text-lg text-lmhy-charcoal/80 italic mb-4">
-                "Henderson offers something for everyone—condos, single-story homes, and 4+ bedroom floor plans.
-                As a Berkshire Hathaway HomeServices agent, I help clients cut through the options and find
-                the community that fits their lifestyle. There's a reason Henderson keeps winning 'Best Places
-                to Live' awards."
-              </blockquote>
-              <cite className="text-lmhy-charcoal font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* FAQ Section */}
           <section className="mb-16 max-w-4xl mx-auto">
@@ -352,12 +330,10 @@ export default function HendersonPage() {
               </div>
               <div className="bg-white border border-lmhy-sand/60 rounded-lg p-6">
                 <h3 className="font-bold text-lmhy-charcoal mb-2">
-                  How safe is Henderson compared to Las Vegas?
+                  Where can I check crime data for Henderson?
                 </h3>
                 <p className="text-lmhy-charcoal/70">
-                  Henderson Police publish crime data. It has been named
-                  in national "Best Places to Live" rankings
-                  for its parks, trails, and public crime data.
+                  Crime data is public. See the police department's crime map.
                 </p>
               </div>
               <div className="bg-white border border-lmhy-sand/60 rounded-lg p-6">
@@ -365,7 +341,7 @@ export default function HendersonPage() {
                   What are the best neighborhoods in Henderson?
                 </h3>
                 <p className="text-lmhy-charcoal/70">
-                  Henderson's top neighborhoods include Green Valley (established, mature landscaping),
+                  Henderson's top neighborhoods include Green Valley (mature landscaping),
                   Inspirada (resort-style amenities), MacDonald Highlands (luxury), Anthem (parks and community centers),
                   and Lake Las Vegas (waterfront living). Each offers distinct lifestyle options.
                 </p>

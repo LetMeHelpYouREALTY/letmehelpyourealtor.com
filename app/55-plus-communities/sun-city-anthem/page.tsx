@@ -130,7 +130,7 @@ export default function SunCityAnthemPage() {
               Sun City Anthem
             </h1>
             <p className="text-xl text-lmhy-charcoal/70">
-              7,100+ homes. Mountain views. Henderson safety. Championship golf.
+              7,100+ homes. Mountain views. Championship golf.
             </p>
           </div>
 
@@ -169,7 +169,7 @@ export default function SunCityAnthemPage() {
                 <strong>Sun City Anthem</strong> brings the legendary Sun City lifestyle to Henderson,
                 Nevada's second-largest city. Built by Del Webb from 1998-2008, this
                 7,100+ home community offers stunning mountain views, championship golf, and
-                resort-caliber amenities—all within Henderson's renowned safety and quality of life.
+                resort-caliber amenities in Henderson.
               </p>
               <p>
                 The community's centerpiece is the Anthem Center, a 64,000 sq ft clubhouse featuring
@@ -192,27 +192,11 @@ export default function SunCityAnthemPage() {
                 <Shield className="h-8 w-8 text-green-600 mr-4 flex-shrink-0 mt-1" />
                 <div>
                   <h3 className="text-xl font-bold text-lmhy-charcoal mb-4">
-                    Why Henderson Matters
+                    Crime Data You Can Check
                   </h3>
                   <p className="text-lmhy-charcoal/80 mb-4">
-                    Henderson Police publish crime data online. For 55+ buyers,
-                    this translates to peace of mind, stable property values, and a community that
-                    attracts similar residents who value safety and quality of life.
+                    Crime data is public. See the police department's crime map.
                   </p>
-                  <div className="grid md:grid-cols-3 gap-4">
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">#2</div>
-                      <div className="text-sm text-lmhy-charcoal/70">Crime Map Online</div>
-                    </div>
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">A+</div>
-                      <div className="text-sm text-lmhy-charcoal/70">Livability Score</div>
-                    </div>
-                    <div className="text-center bg-white rounded-lg p-4">
-                      <div className="text-2xl font-bold text-green-600">Low</div>
-                      <div className="text-sm text-lmhy-charcoal/70">Property Crime</div>
-                    </div>
-                  </div>
                 </div>
               </div>
             </div>
@@ -272,7 +256,7 @@ export default function SunCityAnthemPage() {
               <div className="bg-white rounded-xl p-6 border border-lmhy-sand/60">
                 <h3 className="font-bold text-lmhy-charcoal mb-2">Liberty</h3>
                 <p className="text-lmhy-charcoal/70 text-sm mb-3">
-                  Original phase with established landscaping. Close to Anthem Center. Most
+                  Original phase with mature landscaping. Close to Anthem Center. Most
                   affordable options starting around $350K.
                 </p>
               </div>
@@ -299,21 +283,6 @@ export default function SunCityAnthemPage() {
             </div>
           </section>
 
-          {/* Expert Quote */}
-          <section className="mb-16 max-w-4xl mx-auto">
-            <div className="bg-lmhy-coral/5 border-l-4 border-lmhy-coral rounded-r-xl p-8">
-              <blockquote className="text-lg text-lmhy-charcoal/80 italic mb-4">
-                "Sun City Anthem combines everything Henderson is known for—safety, quality, and
-                stunning scenery—with the Del Webb lifestyle. The views from the upper sections
-                are spectacular, and the Anthem Center rivals any resort clubhouse I've seen.
-                As a <strong>Berkshire Hathaway HomeServices</strong> agent, I help buyers find
-                the right balance of views, price, and proximity to amenities."
-              </blockquote>
-              <cite className="text-lmhy-charcoal font-semibold">
-                — Dr. Jan Duffy, Berkshire Hathaway HomeServices Nevada Properties
-              </cite>
-            </div>
-          </section>
 
           {/* CTA */}
           <section className="text-center bg-green-600 text-white rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">

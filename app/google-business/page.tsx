@@ -106,21 +106,15 @@ export default function GoogleBusinessPage() {
                   </div>
                 </div>
                 
-                {/* Rating & CTA */}
+                {/* Reviews link & CTA */}
                 <div className="text-center bg-white/10 rounded-xl p-8">
-                  <div className="flex justify-center mb-4">
-                    {[1, 2, 3, 4, 5].map((star) => (
-                      <Star key={star} className="h-8 w-8 text-yellow-400 fill-yellow-400" />
-                    ))}
-                  </div>
-                  <p className="text-3xl font-bold mb-2">5.0 / 5.0</p>
                   <a
                     href="https://www.realtor.com/realestateagents/63340593275bf055fedf5ff1"
                     target="_blank"
                     rel="noopener noreferrer"
                     className="block text-white/70 mb-6 underline-offset-2 hover:underline"
                   >
-                    50 reviews on Realtor.com
+                    Read reviews on Realtor.com
                   </a>
                   <a
                     href={`tel:${businessInfo.phone.tel}`}
